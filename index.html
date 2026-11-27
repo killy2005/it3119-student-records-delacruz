@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Records System</title>
+</head>
+<body>
+  <main>
+    <h1>Student Records System</h1>
+    <p>Class demonstration. Fictional records only.</p>
+    <p id="auth-message">Sign in to continue.</p>
+
+    <section id="login">
+      <h2>Operator sign in</h2>
+      <label>Email</label>
+      <input id="email" type="email" required />
+      <label>Password</label>
+      <input id="password" type="password" required />
+      <button id="sign-in" type="button">Sign in</button>
+      <button id="register" type="button">Register</button>
+    </section>
+
+    <section id="app" hidden>
+      <p>Signed in as <span id="user-email"></span></p>
+      <button id="sign-out" type="button">Sign out</button>
+
+      <h2>Add or edit a student</h2>
+      <form id="student-form">
+        <label>Student number</label>
+        <input id="student-no" required />
+        <label>First name</label>
+        <input id="first-name" required />
+        <label>Last name</label>
+        <input id="last-name" required />
+        <label>Year level</label>
+        <input id="year-level" type="number" min="1" max="4" required />
+        <label>Student email</label>
+        <input id="student-email" type="email" required />
+        <label>Course</label>
+        <select id="course" required></select>
+        <button id="save-student" type="submit">Save student</button>
+        <button id="clear-form" type="button">Clear form</button>
+      </form>
+      <p id="message" role="status"></p>
+
+      <h2>Student list</h2>
+      <label>Search name or student number</label>
+      <input id="search" />
+      <button id="refresh-list" type="button">Refresh list</button>
+      <ul id="student-list"></ul>
+
+      <h2>Course report</h2>
+      <p>Choose a course above, then click Count students.</p>
+      <button id="count" type="button">Count students</button>
+      <p id="report"></p>
+    </section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
