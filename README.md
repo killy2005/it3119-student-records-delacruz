@@ -20,4 +20,4 @@ VS Code, Node.js, HTML/CSS/JavaScript, Vite, Supabase, GitHub, Vercel
 
 ## Notes
 - Fictional/sample data only
-- Keep .env.local private
+- Keep .env.local private 
